@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Techno-Commercial Offer</title>
+  <style>
+    /* ---------------------------
+       APTOS FONT EMBEDDING
+    ----------------------------*/
+    @font-face {
+      font-family: 'Aptos';
+      src: url('file:///app/fonts/Aptos.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Aptos';
+      src: url('file:///app/fonts/Aptos-Bold.ttf') format('truetype');
+      font-weight: bold;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Aptos';
+      src: url('file:///app/fonts/Aptos-Italic.ttf') format('truetype');
+      font-weight: normal;
+      font-style: italic;
+    }
+    @font-face {
+      font-family: 'Aptos';
+      src: url('file:///app/fonts/Aptos-BoldItalic.ttf') format('truetype');
+      font-weight: bold;
+      font-style: italic;
+    }
+
+    /* ---------------------------
+       GLOBAL STYLES
+    ----------------------------*/
+    body {
+      font-family: 'Aptos', 'Calibri', 'Segoe UI', sans-serif;
+      font-size: 16px;          /* ✅ content font size */
+      line-height: 1.6;
+      margin: 0;
+      padding-top: 120px;
+      padding-bottom: 70px;
+      padding-left: 40px;
+      padding-right: 40px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Aptos', sans-serif;
+      font-size: 18px;          /* ✅ same size for all headers */
+      margin-top: 24px;
+      margin-bottom: 10px;
+      color: #f46b26;
+      page-break-after: avoid;
+    }
+
+    .section {
+      margin-top: 28px;
+      
+    }
+
+    p {
+      text-align: justify;
+      margin-top: 6px;
+      margin-bottom: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      page-break-inside: avoid;
+    }
+
+    table, th, td {
+      border: 1px solid black;
+    }
+
+    th, td {
+      padding: 6px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    p, table, td, th {
+      font-size: 16px;
+    }
+
+    tr {
+      page-break-inside: avoid;
+    }
+
+    .no-border td {
+      border: none;
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    .right {
+      text-align: right;
+    }
+
+    .footer {
+      margin-top: 40px;
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .footer-line {
+      border-top: 1px solid black;
+      padding-top: 5px;
+    }
+
+    .page-break {
+      page-break-before: always;
+    }
+
+    .section-title {
+      text-align: left;
+      color: #f46b26;
+    }
+
+    /* ---------------------------
+       WATERMARK
+    ----------------------------*/
+    .other-pages {
+      position: relative;
+    }
+
+    .watermark {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      width: 600px;
+      height: 400px;
+      transform: translate(-50%, -50%);
+      opacity: 0.35;
+      z-index: 0;
+      text-align: center;
+      pointer-events: none;
+    }
+
+    .watermark img {
+      width: 240px;
+      display: block;
+      margin: 0 auto 20px;
+      opacity: 0.35;
+      transform: rotate(0deg);
+    }
+
+    .watermark-text {
+      font-size: 64px;
+      font-weight: 700;
+      color: #000;
+      letter-spacing: 6px;
+      opacity: 0.25;
+      transform: rotate(0deg);
+    }
+  /* ---------------------------
+    PAGE BREAK CONTROL (FINAL)
+  ----------------------------*/
+
+  .section {
+    page-break-inside: avoid;
+  }
+
+  h2, h3 {
+    page-break-after: avoid;
+  }
+
+  table, tr {
+    page-break-inside: avoid;
+  }
+
+  .page-break {
+    page-break-before: always;
+  }
+  /* ---------------------------
+   HIGHLIGHT LABEL COLOR
+  ----------------------------*/
+  .label {
+    color: #f46b26;
+    font-weight: bold;
+  }
+
+  .prepared-for {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+</style>
+
+  </style>
+</head>
+<body>
+  <!-- FIRST PAGE -->
+  <div class="first-page">
+
+    <div style="text-align: center; margin-top: -120px;">
+      <img
+        src="{{FIRST_PAGE_IMAGE}}"
+        alt="Solar Image"
+        style="max-width:100%; max-height:400px;"
+      />
+    </div>
+
+    <h2>Techno-Commercial Offer</h2>
+
+    <table class="no-border">
+      <tr>
+        <td><span class="label">Offer Number:</span> {{OFFER_NO}}</td>
+        <td><span class="label">Date:</span> {{OFFER_DATE}}</td>
+      </tr>
+      <tr>
+        <td><span class="label">Project Name:</span> {{PROJECT_NAME}}</td>
+        <td><span class="label">Revision:</span> {{REVISION}}</td>
+      </tr>
+    </table>
+
+    <div class="section">
+      <span class="label">Prepared For:</span><br />
+      <p class="prepared-for">
+        {{PREPARED_FOR}}
+      </p>
+    </div>
+
+
+    <div class="section">
+      <span class="label">Prepared By:</span><br />
+      M/s SAI Automation Analytics LLP<br />
+      #9, 3rd Floor, Krishna Kasthuri, 1st cross, Sanjay Nagar Main Road,<br />
+      RMV 2nd Stage, Ashwath Nagar, Bangalore-560094.<br />
+      Phone: +91 99457 12362<br />
+      Email: info@saiautomation.co.in<br />
+      Website: www.saiautomation.co.in
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Revision History:</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Revision</th>
+            <th>Date</th>
+            <th>Author</th>
+            <th>Checked</th>
+            <th>Change</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{REVISION_ROWS}}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div style="page-break-before: always;"></div>
+
+  <!-- OTHER PAGES -->
+  <div class="other-pages">
+
+      <!-- WATERMARK (appears on all pages) -->
+  <div class="watermark">
+    <img src="{{WATERMARK_IMAGE}}" />
+    <div class="watermark-text">CONFIDENTIAL</div>
+  </div>
+
+    <h2 class="section-title">Table of Contents</h2>
+    <table class="no-border">
+      <tr>
+      <td>
+        1. Statement of Confidentiality & Non-Disclosure:
+        <span class="dots"></span>
+      </td>
+      <td class="right">4</td>
+    </tr>
+
+      <tr>
+        <td>2. Executive Summary</td>
+        <td class="right">4</td>
+      </tr>
+      <tr>
+        <td>3. Project Description</td>
+        <td class="right">5</td>
+      </tr>
+      <tr>
+        <td>4. Scope of Work</td>
+        <td class="right">7</td>
+      </tr>
+      <tr>
+        <td>5. Exclusions</td>
+        <td class="right">8</td>
+      </tr>
+      <tr>
+        <td>6. Service Level Agreement (SLA) Terms</td>
+        <td class="right">9</td>
+      </tr>
+      <tr>
+        <td>7. Price Schedule</td>
+        <td class="right">11</td>
+      </tr>
+      <tr>
+        <td>8. Payment Terms</td>
+        <td class="right">12</td>
+      </tr>
+      <tr>
+        <td>9. Terms & Conditions</td>
+        <td class="right">12</td>
+      </tr>
+      <tr>
+        <td>10. Delivery</td>
+        <td class="right">12</td>
+      </tr>
+    </table>
+
+    <div class="page-break"></div>
+
+    <div class="section">
+      <h2 class="section-title" data-section="confidentiality">1. Statement of Confidentiality & Non-Disclosure</h2>
+      <p>
+        This document contains confidential and proprietary information belonging to M/s SAI Automation. 
+        By reviewing this material, you agree to treat all information contained herein as strictly confidential and not to disclose it to any third party without prior written consent from M/s SAI Automation. 
+        The information provided is intended solely for the purpose of evaluating a potential business relationship and must not be used for any other purpose without explicit authorization. 
+
+        You acknowledge that unauthorized disclosure of this confidential information may cause irreparable harm to M/s SAI Automation. 
+        Therefore, you agree to take all necessary precautions to protect the confidentiality of this information, including limiting access to only those employees or agents who require it for the evaluation process. 
+        Any breach of this agreement may result in legal action to enforce its terms and protect the interests of M/s SAI Automation. 
+      </p>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title" data-section="executive">2. Executive Summary:</h2>
+      <p>
+        In today fast-paced and dynamic market, timely and precise technical service is paramount to maintaining operational efficiency and achieving strategic goals. 
+        At SAI Automation, we understand the critical importance of aligning our technical services with your specific needs and deadlines. 
+        Our mission is to deliver high-quality solutions that are not only technically superior but also punctual, ensuring that your project progresses smoothly without delays. 
+
+        This offer outlines our commitment to providing exceptional technical services tailored to your unique requirements. 
+        We have meticulously designed our service delivery framework to ensure that every phase of the project is executed on schedule, with the utmost attention to detail and quality. 
+        Our team of experienced professionals is dedicated to understanding your objectives and delivering solutions that meet and exceed your expectations.  
+      </p>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title" data-section="project">3. Project Description:</h2>
+      <p>
+        This document outlines the techno-commercial solution for the Annual Maintenance Contract (AMC) services for the SCADA system, designed to ensure the continued optimal performance of solar power plants. 
+        The SCADA (Supervisory Control and Data Acquisition) system is an essential tool for the monitoring and management of solar energy production, providing real-time insights into various operational parameters. 
+      </p>
+      <p> 
+        Under the AMC services, we offer comprehensive support to maintain and enhance the functionality of the SCADA system. Our services include regular system inspections, software updates, troubleshooting, and on-demand technical support to address any issues that may arise. 
+        These services are designed to ensure uninterrupted monitoring and control of key plant components, such as inverters, weather stations, power meters, and energy storage systems. 
+      </p>
+      <p>
+        The SCADA system continuously collects and analyzes data from all critical assets in the solar plant. The AMC service package ensures that these systems are always running at peak performance, minimizing the risk of system failures and maximizing energy output. 
+        Our proactive maintenance approach involves early detection of anomalies or performance deviations, enabling quick corrective actions to reduce downtime and prevent costly disruptions. 
+      </p>
+      <p>
+        The AMC services also include remote monitoring and diagnostics, ensuring that any issues can be addressed promptly, regardless of location. 
+        With a focus on reliability, efficiency, and long-term sustainability, our SCADA AMC services help maintain the operational integrity of solar power plants, supporting smooth and uninterrupted energy production. 
+      </p>
+      <p>
+        Through this AMC offering, “SAI Automation” not only ensures the continued functionality of your SCADA system but also contributes to improved performance, enhanced decision-making, and the long-term success of your solar energy projects. 
+      </p>
+      <p><b>Importance of SCADA Monitoring in Solar Plants</b></p>
+      <p>
+        SCADA (Supervisory Control and Data Acquisition) monitoring systems are crucial for the efficient operation and management of solar plants. These systems enable real-time data collection and analysis, which are vital for optimizing the performance and reliability of solar energy generation. 
+        One of the primary reasons for implementing SCADA monitoring is to ensure that operators have immediate access to critical operational data. This data includes energy production levels, equipment health, environmental conditions, and system alerts, all of which are essential for informed decision-making and efficient management. 
+      </p>  
+      <p>
+        SCADA systems facilitate continuous performance monitoring, allowing operators to detect and respond to issues before they escalate into significant problems. 
+        For instance, by analyzing data from inverters, weather stations, and other sensors, SCADA can identify anomalies such as under-performance or equipment malfunctions. This proactive approach helps minimize downtime and enhances the overall efficiency of the solar plant. 
+        Additionally, the ability to generate real-time alerts ensures that operators can take swift corrective actions, thus maintaining optimal energy output and reducing operational costs. 
+        Another significant advantage of SCADA monitoring is its role in facilitating regulatory compliance and reporting. Many jurisdictions require solar plants to maintain specific performance metrics and report operational data to regulatory bodies. A robust SCADA system simplifies this process by automating data collection and generating comprehensive reports, ensuring compliance with legal and environmental standards. 
+      </p>
+      <p>
+        Moreover, SCADA systems enhance remote management capabilities, allowing operators to monitor and control solar plants from virtually anywhere. This is particularly beneficial for large solar installations that may be geographically dispersed. With remote access, operators can adjust system settings, perform diagnostics, and conduct maintenance without the need for on-site visits, thereby saving time and resources. 
+        Finally, SCADA monitoring supports long-term strategic planning by providing valuable insights into the plant's operational performance over time. By analyzing historical data, operators can identify trends, forecast energy production, and make informed decisions about future investments and upgrades. This data-driven approach not only enhances current operations but also ensures the long-term sustainability and profitability of solar energy projects. 
+        In summary, SCADA monitoring is essential for maximizing the efficiency, reliability, and profitability of solar plants. By providing real-time data, facilitating proactive maintenance, ensuring regulatory compliance, enabling remote management, and supporting long-term strategic planning, SCADA systems play a vital role in the successful operation of solar energy facilities. 
+      </p>
+    </div>
+    
+    <div class="section">
+      <h2 class="section-title" data-section="scope">4. Scope of Work</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Sr. No</th>
+            <th>Scope of Work</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="center">1</td>
+            <td>System Health Check & Inspections</td>
+            <td>
+              Regular inspections to ensure the SCADA system’s hardware and
+              software are functioning optimally. Includes checks for inverters,
+              weather stations, power meters, and communication systems.
+            </td>
+          </tr>
+
+          <tr>
+            <td class="center">2</td>
+            <td>System Diagnostics & Troubleshooting</td>
+            <td>
+              On-demand diagnostics and troubleshooting for any issues identified
+              in the SCADA system, including hardware failures (only related to
+              SCADA equipment), data inconsistencies, or communication errors.
+            </td>
+          </tr>
+
+          <tr>
+            <td class="center">3</td>
+            <td>Remote Monitoring & Support</td>
+            <td>
+              24/7 remote monitoring to detect potential issues in real-time,
+              along with remote troubleshooting and issue resolution support.
+            </td>
+          </tr>
+
+          <tr>
+            <td class="center">4</td>
+            <td>Preventive Maintenance</td>
+            <td>
+              Scheduled preventive maintenance to identify and resolve potential
+              issues before they affect system performance.
+            </td>
+          </tr>
+
+          <tr>
+            <td class="center">5</td>
+            <td>Data Backup & Recovery</td>
+            <td>
+              Regular backups of SCADA data and configurations, with procedures
+              in place for quick recovery in case of data loss or system failure.
+            </td>
+          </tr>
+
+          <tr>
+            <td class="center">6</td>
+            <td>Disaster Recovery Planning & Implementation</td>
+            <td>
+              Maintain DR plan including RTO 4 hours, RPO 15 minutes, DR drills
+              and emergency restoration procedures.
+            </td>
+          </tr>
+
+          <tr>
+            <td class="center">7</td>
+            <td>Cybersecurity Compliance & Data Protection</td>
+            <td>
+              Maintains Cyber security configurations and if updates required that
+              can be done by us. Note: New configuration/installation not in our scope.
+            </td>
+          </tr>
+
+          <tr>
+            <td class="center">8</td>
+            <td>Technical Support & On-Site Assistance</td>
+            <td>
+              Access to dedicated technical support via phone, email, and on-site
+              visits if required to address complex issues or system failures.
+            </td>
+          </tr>
+
+          <tr>
+            <td class="center">9</td>
+            <td>System Optimization</td>
+            <td>
+              Periodic system performance reviews and recommendations for
+              optimizing energy generation, monitoring, and control processes.
+            </td>
+          </tr>
+
+          <tr>
+            <td class="center">10</td>
+            <td>Documentation & Compliance</td>
+            <td>
+              Maintaining comprehensive documentation of system updates, service logs, and 
+              compliance with relevant industry standards detailed logs, DR procedures.
+            </td>
+          </tr>
+
+          <tr>
+            <td class="center">11</td>
+            <td>Field Issues</td>
+            <td>
+             Support via remotely to troubleshooting the issues and determine the
+             root cause in coordination with Asset team.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title" data-section="exclusions">5. Exclusions</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Sr. No</th>
+            <th>Scope of Work</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="center">1</td>
+            <td>Fibre Optic Cable</td>
+            <td>
+              If any Fibre Optic cable damage, rectification work shall be taken
+              care of by the customer.
+            </td>
+          </tr>
+
+          <tr>
+            <td class="center">2</td>
+            <td>Materials</td>
+            <td>
+              All materials related to automation such as PLC, Converter, Cables,
+              Power Supply failures are in customer scope. If required, materials
+              will be supplied with a separate PO.
+            </td>
+          </tr>
+
+          <tr>
+            <td class="center">3</td>
+            <td>Field issues (Hardware Failure)</td>
+            <td>
+              Field failures should take care by Asset team . (I.e Communication
+              cable problem, MFM Comm Card, WMS failure FO slicing failure,
+              RS485 convertors and SMB communication cord replacement and etc.,)
+            </td>
+          </tr>
+
+          <tr>
+            <td class="center">4</td>
+            <td>License</td>
+            <td>
+              Any subscription such as Antivirus, Firewall, or SCADA licenses
+              shall be taken care of by the customer.
+            </td>
+          </tr>
+
+          <tr>
+            <td class="center">5</td>
+            <td>Cyber Security</td>
+            <td>
+              Cyber security norms shall be taken care of by the customer.
+            </td>
+          </tr>
+
+          <tr>
+            <td class="center">6</td>
+            <td>New Requirements</td>
+            <td>
+              Minor requirements will be fulfilled. Major changes shall be
+              executed through a separate PO.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="section page-break">
+    <h2 class="section-title">6. Service Level Agreement (SLA) Terms</h2>
+
+    <p>
+      The scope of services will be executed with the mentioned segregations for effective governance
+      for the assets as mentioned in Annexure 1. The governance will be ensured by the Single Point of
+      Contact (SPOC) from the customer and M/s SAI Automation.
+    </p>
+
+    <h3>6.1 Incidents</h3>
+    <p><b>Definition:</b> An unplanned interruption in service or reduction in its quality that requires immediate resolution. Typically results in user complaints or system errors and requires reactive support.</p>
+    <p><b>Examples:</b> System errors, performance issues, user access problems</p>
+    <p><b>SLA:</b> Response within 1–4 hours based on priority. Resolution time depends on issue complexity.</p>
+
+    <h3>6.2 Service Requests</h3>
+    <p><b>Definition:</b> A formal request for minor changes, data updates, or new configuration within existing software functionality.</p>
+    <p><b>Examples:</b> User creation, report modifications, database updates, configuration changes</p>
+    <p><b>SLA:</b> Response within 8 hours. Resolution within 2 business days.</p>
+
+    <h3>6.3 Change Requests</h3>
+    <p><b>Definition:</b> Planned modifications requiring analysis, design, and development.</p>
+    <p><b>Examples:</b> New reports, process enhancements, custom developments, integration work.</p>
+    <p><b>Process:</b> Change requests shall follow a formal approval workflow including effort estimation and project management.</p>
+
+    <h3>6.4 Support Window</h3>
+    <ul>
+      <li><b>Standard Hours:</b> Monday to Saturday, 9:00 AM to 6:30 PM IST</li>
+      <li><b>Emergency Support:</b> Available beyond standard hours for Priority 1 (P1) critical issues</li>
+      <li><b>Planned Maintenance:</b> Coordinated during mutually agreed maintenance windows</li>
+    </ul>
+
+    <h3>6.5 Compliance & Reporting</h3>
+    <ul>
+      <li>Monthly SLA compliance report including uptime, incident response, and Disaster Recovery results</li>
+      <li>
+        Quarterly cybersecurity audit report  
+        (Audit details to be provided by the customer before AMC contract finalization and mutually agreed between both parties)
+      </li>
+    </ul>
+
+    <h3>6.6 Governance</h3>
+    <ul>
+      <li>Weekly functional governance meetings with customer SPOC</li>
+      <li>Monthly governance review and reporting with customer SPOC</li>
+      <li>The customer shall provide secure access to their ticketing system for managing incidents, service requests, and change requests</li>
+    </ul>
+
+    <h3>6.7 Incident Response & Resolution Matrix</h3>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Priority</th>
+          <th>Severity Definition</th>
+          <th>Response Time</th>
+          <th>Resolution Time</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>Priority 1 – Critical</b></td>
+          <td>
+            Critical issues affecting SCADA application functionality<br />
+            • Complete application outage<br />
+            • Data loss<br />
+            • Security breach compromising the environment
+          </td>
+          <td>1 Hour</td>
+          <td>4 Business Hours</td>
+        </tr>
+
+        <tr>
+          <td><b>Priority 2 – High</b></td>
+          <td>
+            Significant issues impacting SCADA functionality<br />
+            • Major functionality loss<br />
+            • Disruption of critical business processes<br />
+            • Data corruption with partial backup
+          </td>
+          <td>2 Hours</td>
+          <td>8 Business Hours</td>
+        </tr>
+
+        <tr>
+          <td><b>Priority 3 – Medium</b></td>
+          <td>
+            Minor to moderate issues with limited impact<br />
+            • Minor functionality loss in non-critical areas<br />
+            • Cosmetic issues<br />
+            • No impact on critical business processes
+          </td>
+          <td>4 Hours</td>
+          <td>2 Business Days</td>
+        </tr>
+
+        <tr>
+          <td><b>Priority 4 – Low</b></td>
+          <td>
+            General improvements or minor requests<br />
+            • Enhancement requests<br />
+            • Documentation updates<br />
+            • Training requests
+          </td>
+          <td>8 Hours</td>
+          <td>5 Business Days</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+    <div class="section">
+      <h2 class="section-title" data-section="price">7. Price Schedule</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>S.No</th>
+            <th>Description</th>
+            <th>Qty</th>
+            <th>Unit Price</th>
+            <th>Total Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="center">1</td>
+            <td>AMC Service support for 1 Year</td>
+            <td class="center">{{QTY}}</td>
+            <td class="right">{{AMC_PRICE}}</td>
+            <td class="right">{{TOTAL}}</td>
+          </tr>
+          <tr>
+            <td class="center">2</td>
+            <td>Additional visit – Per Manday</td>
+            <td class="center">1</td>
+            <td class="right">{{MANDAY_PRICE}}</td>
+            <td class="center">At actual</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    
+    <div class="section">
+      <h2 class="section-title" data-section="payment">8. Payment Terms</h2>
+      <ul>
+        <li>100% payment at the end of each quarter on submission of invoice.</li>
+        <li>All prices quoted are without considering GST. Applicable GST shall be charged extra.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title" data-section="terms">9. Terms & Conditions</h2>
+      <ul>
+        <li>If any site visit is required, local travel shall be considered in customer scope.</li>
+        <li>Lodging and accommodation shall be in customer scope.</li>
+        <li>
+          Site deputation shall be charged extra as per man-day charges mentioned in the price schedule,
+          excluding travel tickets. Travel costs shall be charged at actuals.
+        </li>
+        <li>
+          PLC &amp; SCADA passwords shall be provided by the customer for any modifications required
+          at software or logic level.
+        </li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title" data-section="delivery">10. DELIVERY</h2>
+      <p>
+        There is no supply considered in this offer, Only technical service support is considered. 
+      </p>
+      <p>
+        “Empowering Your Vision with Precision and Excellence” 
+      </p>
+      <p> 
+        This motto conveys, Dedication to not only understanding and fulfilling customers needs but
+        also delivering high-quality, precise solutions that drive their success.
+        We look forward to the opportunity to collaborate with you and contribute to the success of your
+        project. For any further information or to discuss the offer in detail, please do not hesitate to
+        contact us.
+      </p> 
+      <p>    
+        Thank you for considering SAI Automation Analytics for your solar and industrial automation
+        needs. Together, let’s create a brighter, more efficient future.
+      </p>
+    </div>
+
+    <div class="section">
+      <span class="label">Contact Person:</span><br />
+      A. Arunchandar<br />
+      Phone: +91 9600787130<br />
+      Email: arunchandar@saiautomation.co.in
+    </div>
+  </div>
+
+</body>
+</html>
