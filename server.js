@@ -4,6 +4,9 @@ const path = require('path');
 
 const app = express();
 
+// Define BEFORE using
+const reactBuildPath = path.join(__dirname, 'public');
+
 /* ========================
    MIDDLEWARE
 ======================== */
@@ -11,7 +14,12 @@ app.use(cors());
 app.use(express.json());
 
 /* ========================
-   API ROUTES
+   REACT STATIC FILES FIRST
+======================== */
+app.use(express.static(reactBuildPath));
+
+/* ========================
+   API ROUTES (before SPA)
 ======================== */
 app.use('/api/auth', require('./routes/auth.routes'));
 app.use('/api/offer', require('./routes/offer.routes'));
@@ -22,14 +30,8 @@ app.use('/api/offer', require('./routes/offer.routes'));
 app.use('/download', express.static(path.join(__dirname, 'output')));
 
 /* ========================
-   REACT PRODUCTION BUILD
+   SPA FALLBACK (LAST)
 ======================== */
-const reactBuildPath = path.join(__dirname, 'public');
-
-// Serve React static files
-app.use(express.static(reactBuildPath));
-
-// SPA fallback (must be LAST)
 app.get('*', (req, res) => {
   res.sendFile(path.join(reactBuildPath, 'index.html'));
 });
@@ -39,7 +41,6 @@ app.get('*', (req, res) => {
 ======================== */
 const PORT = process.env.PORT || 5000;
 const HOST = '0.0.0.0';
-
 app.listen(PORT, HOST, () => {
   console.log(`🚀 App running at http://${HOST}:${PORT}`);
 });
